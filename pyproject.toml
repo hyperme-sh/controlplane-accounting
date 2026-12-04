@@ -11,7 +11,7 @@ license-files = ["LICENSE"]
 dependencies = []
 
 [project.optional-dependencies]
-postgres = ["psycopg[binary]>=3.2"]
+postgres = ["psycopg[binary]>=3.3.9"]
 http = ["httpx>=0.29.0"]
 
 [tool.hatch.build.targets.wheel]
