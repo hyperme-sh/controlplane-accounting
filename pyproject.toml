@@ -14,6 +14,9 @@ dependencies = []
 postgres = ["psycopg[binary]>=3.3.9"]
 http = ["httpx>=0.29.0"]
 
+[dependency-groups]
+dev = ["hatchling", "httpx>=0.29.0", "pytest", "pytest-asyncio"]
+
 [tool.hatch.build.targets.wheel]
 packages = ["src/controlplane_accounting"]
 
