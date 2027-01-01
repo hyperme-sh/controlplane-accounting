@@ -93,7 +93,8 @@ vectors only; missing backend prerequisites must report blocked, never green ski
 
 `config.configured_backend(config, authorize=policy)` now selects internal by
 default, or explicit none/http. Internal and none require
-ACCOUNTING_DATABASE_URL and the `postgres` extra. HTTP requires ACCOUNTING_URL,
+ACCOUNTING_DATABASE_URL and the `postgres` extra (psycopg[binary] >= 3.3.11).
+HTTP requires ACCOUNTING_URL,
 ACCOUNTING_TOKEN and the `http` extra. No missing config or outage changes mode.
 The trusted owner supplies a synchronous policy returning exactly True only for
 allowed (scope, operation) pairs, including a separate grant permission. Every
